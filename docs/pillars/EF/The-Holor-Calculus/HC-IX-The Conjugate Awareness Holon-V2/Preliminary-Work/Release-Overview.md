@@ -151,7 +151,7 @@ This packet exists because the work has reached a threshold where structural clo
 It now becomes possible to release a finite surface that includes:
 
 - the central question
-- the governing relation
+- the navigating relation
 - the claim hierarchy
 - the first orienting operators
 - the first communicative architecture
@@ -266,7 +266,7 @@ It asks only that the reader meet the packet in the order and burden proper to e
 
 The work may then be tested, deepened, challenged, clarified, and returned.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

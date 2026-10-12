@@ -291,7 +291,7 @@ It does **not** demote architecture notes simply because they are not yet theore
 
 It does claim that the formal burden must remain visible and concentrated where it actually belongs.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

@@ -178,7 +178,7 @@ claim_hierarchy:
 
   charter:
     burden: >
-      Normative or covenantal statement of purpose, vow, and governing relation.
+      Normative or covenantal statement of purpose, vow, and navigating relation.
     permits:
       - luminous language
       - obligation
@@ -480,7 +480,7 @@ It does **not** excuse vagueness.
 
 It does claim that the work now requires a disciplined publication architecture if it is to pass through hostile reading without interior amputation.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

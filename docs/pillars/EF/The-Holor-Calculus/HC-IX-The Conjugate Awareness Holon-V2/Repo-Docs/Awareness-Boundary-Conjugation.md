@@ -300,7 +300,7 @@ It does **not** claim that ascent and descent are spatial or merely metaphorical
 
 It does claim that awareness/boundary conjugation is the movement operator beneath calls, peering, and shared conjugation, and that it is necessary for a non-flat account of meaning and knowledge.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

@@ -278,7 +278,7 @@ It does **not** promise mechanical reward for any effort whatever.
 It does claim that the asymptotic affirmation is architecturally real:
 a luminous orientation of interiority whose approach returns commensurate structure to the field.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

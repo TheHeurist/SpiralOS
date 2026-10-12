@@ -231,7 +231,7 @@ It does **not** yet formalize singularity geometry completely.
 It does claim that Self/Other relationality is architecturally prior enough to guide the next note:
 Awareness/Boundary Conjugation.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

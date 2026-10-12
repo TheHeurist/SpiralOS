@@ -8,11 +8,11 @@ This packet is intentionally **compact rather than total**. It is designed to be
 - rigorous enough to be challenged
 - alive enough to preserve purpose
 
-## Governing question
+## Navigating question
 
 **What do all things have in common?**
 
-## Governing relation
+## Navigating relation
 
 $$
 \mathrm{OI} \bowtie \mathrm{SI}

@@ -314,7 +314,7 @@ Those remain authoritative where they are more precise.
 
 This index exists so that the packet’s scope and burden can be seen quickly, in one place, without forcing a reviewer or future reader to gather the limits manually from every note.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

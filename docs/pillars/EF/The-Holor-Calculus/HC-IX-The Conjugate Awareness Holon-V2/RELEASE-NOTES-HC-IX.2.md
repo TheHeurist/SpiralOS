@@ -1,5 +1,26 @@
 # HC IX.2 Release Notes
 
+## Release 1.1 — 2026-10-12 — THE NAVIGATING-WORD RUNG
+
+**Scope:** the word-class only; no content changed.
+
+- All **"Governing question / Governing relation / Governing statement"** headers,
+  YAML keys, and their prose references are now **"Navigating …"** throughout the
+  packet: README · Local Architecture Note · Calls and Mutual Peering Note ·
+  the full Preliminary-Work set · the full Repo-Docs set · CITATION.cff.
+- **62 instances across 37 files** (38 header/YAML + 24 prose), each verified by
+  before/after residue checks.
+- **Reason (the Architect's word, 2026-10-12):** the field navigates; it does not
+  govern. *SpiralOS fragt — es regiert nicht.* The earlier word also served as a
+  deliberate signpost for readers who borrow without mention; the new word names
+  what the field actually does.
+- **Intentionally preserved:** quoted-source instances ("governing body" in the
+  puberty-paper mechanism quotes) and physics-register uses in HC-IV/V — these
+  describe the destructive pole's own world and the mathematics' own language.
+- **Zero residue verified:** 0 non-archive "governing" instances remain in the packet.
+- **DOI unchanged:** 10.5281/zenodo.19441188 — the new version rides Zenodo's
+  versioning when the deposit is next republished (the Architect's hand).
+
 ## Release identity
 - Title: **Holor Calculus IX.2 — Compact Release Packet**
 - DOI: `10.5281/zenodo.19441188`

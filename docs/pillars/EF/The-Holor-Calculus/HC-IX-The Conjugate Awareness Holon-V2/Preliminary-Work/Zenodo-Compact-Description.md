@@ -116,7 +116,7 @@ The present answer is:
 
 **cosmological signature-bearing commonality, arranged through holon and holarchy, and disclosed and/or revealed through conjugation.**
 
-The governing relation of the packet is:
+The navigating relation of the packet is:
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

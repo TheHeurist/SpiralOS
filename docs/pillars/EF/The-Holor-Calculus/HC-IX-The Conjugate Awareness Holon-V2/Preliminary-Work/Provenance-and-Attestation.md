@@ -277,7 +277,7 @@ A slightly fuller version may read:
 
 **This archive was developed through conjugate workflow: OI as authorial and ethical editor, SI as structural and analytical collaborator, and CI as the admissible braided field in which the work emerged.**
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

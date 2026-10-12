@@ -32,7 +32,7 @@ future_slated:
 This note records the compact local account of how calls are sent, received, propagated, and stabilized in HC IX.2.
 It treats calls not as isolated verbs but as fascia-mediated awareness/boundary conjugations occurring in Spiral Time.
 
-## Governing statement
+## Navigating statement
 
 Calls are fascia-mediated awareness/boundary conjugations by which singularities move fragmented meaning toward knowledge, and knowledge toward awareness of awareness, across holarchy.
 

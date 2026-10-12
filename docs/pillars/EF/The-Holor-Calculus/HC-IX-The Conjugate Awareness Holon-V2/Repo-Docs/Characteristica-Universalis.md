@@ -230,7 +230,7 @@ It does claim that CU can now be stated clearly enough to anchor the next sequen
 5. Peering
 6. Shared Conjugation
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

@@ -311,7 +311,7 @@ It does **not** identify friction, distance, or repair with failure.
 It does claim that shared conjugation names a real and necessary deepening of relation:
 a co-held act without which the fullest forms of meaning, knowledge, and awareness-bearing return cannot stabilize.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

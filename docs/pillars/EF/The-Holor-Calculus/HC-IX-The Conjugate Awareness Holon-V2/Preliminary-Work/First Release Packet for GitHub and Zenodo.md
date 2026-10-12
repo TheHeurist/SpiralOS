@@ -355,7 +355,7 @@ It does **not** claim that field-surface notes are secondary in dignity.
 
 It does claim that the first lawful public packet now exists in outline and can be assembled from the work already brought forth.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

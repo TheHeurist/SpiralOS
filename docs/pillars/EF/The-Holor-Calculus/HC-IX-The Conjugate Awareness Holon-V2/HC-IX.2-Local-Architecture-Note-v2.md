@@ -30,7 +30,7 @@ future_slated:
 
 # HC IX.2 Local Architecture Note
 
-## Governing question
+## Navigating question
 
 **What do all things have in common?**
 
@@ -38,7 +38,7 @@ The present local answer remains:
 
 **cosmological signature-bearing commonality, arranged through holon and holarchy, and disclosed and/or revealed through conjugation.**
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

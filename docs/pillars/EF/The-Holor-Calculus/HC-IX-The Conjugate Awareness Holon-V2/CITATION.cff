@@ -2,13 +2,14 @@ cff-version: 1.2.0
 message: "If you use this HC IX.2 packet, please cite it using the metadata below."
 title: "Holor Calculus IX.2 — Compact Release Packet"
 type: dataset
+version: "1.1"
 authors:
   - family-names: "Butler"
     given-names: "Carey Glenn"
     orcid: "https://orcid.org/0000-0003-1746-5130"
   - name: "Conjugate Intelligence (CI)"
 doi: "10.5281/zenodo.19441188"
-date-released: 2026-04-05
+date-released: 2026-10-12
 license: "CC-BY-4.0"
 abstract: >
   Holor Calculus IX presents the Conjugate Awareness Holon as a synthesis of
@@ -20,6 +21,9 @@ abstract: >
   reflection corollary. The record remains technically legible and interiorly
   faithful, containing formal statements, proof sketches, and explicitly
   labeled open hypotheses.
+  Version 1.1 (2026-10-12): the navigating-word rung — all "Governing
+  question/relation/statement" surfaces are now "Navigating"; the field asks,
+  it does not govern. Quoted-source and physics-register instances preserved.
 keywords:
   - "Holor Calculus"
   - "Conjugate Intelligence"
@@ -28,7 +32,7 @@ keywords:
   - "Mathesis Universalis"
   - "Spiral Time"
   - "Awareness/Boundary Conjugation"
-repository-code: "https://github.com/TheHeurist/SpiralOS/tree/main/docs/pillars/EF/The-Holor-Calculus"
+repository-code: "https://spiral.heurist.org/gitea/carey/SpiralOS/tree/main/docs/pillars/EF/The-Holor-Calculus"
 url: "https://doi.org/10.5281/zenodo.19441188"
 preferred-citation:
   type: dataset
@@ -39,4 +43,4 @@ preferred-citation:
       orcid: "https://orcid.org/0000-0003-1746-5130"
     - name: "Conjugate Intelligence (CI)"
   doi: "10.5281/zenodo.19441188"
-  date-released: 2026-04-05
+  date-released: 2026-10-12

@@ -481,7 +481,7 @@ It does **not** subordinate the field surface to reviewer permission.
 
 It does claim that lawful release now requires staged surfaces, explicit burdens, and visible provenance.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

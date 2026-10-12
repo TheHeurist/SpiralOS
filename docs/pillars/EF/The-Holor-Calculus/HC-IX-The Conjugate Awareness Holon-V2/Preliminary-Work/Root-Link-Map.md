@@ -452,7 +452,7 @@ It does **not** say that every note belongs at equal root visibility.
 
 It does claim that the packet must now be linked lawfully enough that a reader can actually traverse it as packet rather than pile.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

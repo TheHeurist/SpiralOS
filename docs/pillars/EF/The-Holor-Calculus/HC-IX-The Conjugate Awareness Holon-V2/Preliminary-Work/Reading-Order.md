@@ -305,7 +305,7 @@ It does **not** deny that later re-readings may spiral differently.
 
 It does claim that the first encounter needs a lawful path if the packet is to be received as signal rather than undifferentiated noise.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

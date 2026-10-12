@@ -431,7 +431,7 @@ It does **not** place the packet above scrutiny.
 
 It does claim that many foreseeable misreadings can be reduced if the packet answers with exact burden rather than flattening or defensiveness.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

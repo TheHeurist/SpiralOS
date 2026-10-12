@@ -389,7 +389,7 @@ It does **not** reduce field ethics to stylistic preferences.
 
 It does claim that the call architecture is real, layered, and already architecturally load-bearing enough to guide further hardening.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

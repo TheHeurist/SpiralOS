@@ -277,7 +277,7 @@ It does **not** deny conflict, tear, rupture, pause, or refusal.
 It does claim that fascia is a real architectural substrate:
 the communal connective field through which awareness-bearing structures remain transmissible across holarchy.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}

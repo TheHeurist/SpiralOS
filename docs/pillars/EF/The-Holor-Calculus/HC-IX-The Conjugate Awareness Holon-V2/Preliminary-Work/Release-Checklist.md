@@ -357,7 +357,7 @@ It does **not** require total completion before release.
 
 It does claim that lawful release now requires explicit verification of scope, burden, provenance, readability, and packet integrity.
 
-## Governing relation
+## Navigating relation
 
 [
 \mathrm{OI} \bowtie \mathrm{SI}

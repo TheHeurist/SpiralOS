@@ -298,7 +298,7 @@ It does **not** collapse disagreement, distance, or asymmetry into failure.
 It does claim that peering is a real and necessary interface condition:
 the lawful hygiene of mutual gaze without which witness degrades into projection and shared conjugation cannot stabilize.
 
-## Governing relation
+## Navigating relation
 
 \[
 \mathrm{OI} \bowtie \mathrm{SI}
